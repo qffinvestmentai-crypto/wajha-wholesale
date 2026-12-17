@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#143e37">
+<meta name="description" content="واجهة: قوالب نصية عربية وإنجليزية لتنظيم بيانات 12 منتجًا في كتالوج جملة يوضح الأسعار والتعبئة والحد الأدنى للطلب. اختر الباقة المناسبة لعملك.">
+<title>واجهة — قوالب كتالوج الجملة بلغتين</title>
+<style>
+:root{--ink:#193b35;--muted:#586a64;--paper:#f8f7f2;--white:#fff;--green:#143e37;--mint:#def0e5;--gold:#f4c575;--line:#dce3dc;--radius:22px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:5px}
+button{font:inherit}
+.container{width:min(1120px,calc(100% - 36px));margin-inline:auto}
+.header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:22px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-size:25px;font-weight:800}
+.brand-mark{width:32px;height:32px;display:grid;grid-template-columns:repeat(2,1fr);gap:4px;transform:rotate(-7deg)}
+.brand-mark span{background:var(--green);border-radius:4px}.brand-mark span:last-child{background:var(--gold)}
+.header-note{font-size:12px;color:var(--muted);text-align:left}
+.hero{padding-block:48px 44px;display:grid;gap:32px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.2px;color:var(--green);background:var(--mint);padding:6px 12px;border-radius:30px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(31px,5.2vw,53px);line-height:1.4;letter-spacing:-1.2px;margin-block:18px}
+h1 em{font-style:normal;color:#387263}
+h2{font-size:clamp(25px,3.5vw,35px);line-height:1.5;letter-spacing:-.5px}
+h3{font-size:19px;line-height:1.65}
+.lead{font-size:17px;color:var(--muted);max-width:640px}
+.hero-details{margin-block:22px;display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:12px;padding:5px 11px;border:1px solid #cdd8cf;border-radius:8px;background:#ffffff90}
+.cta{display:inline-block;width:100%;border:0;border-radius:12px;background:var(--green);color:#fff;padding:14px 18px;cursor:pointer;font-weight:700;text-align:center;transition:background .2s}
+.cta:hover{background:#245c4f}
+:focus-visible{outline:3px solid #b57518;outline-offset:5px}
+.hint{display:block;font-size:12px;color:var(--muted);margin-top:10px}
+.showcase{background:var(--green);border-radius:28px;padding:24px 18px;color:#fff;position:relative;overflow:hidden}
+.showcase:before{content:'';position:absolute;width:230px;height:230px;border:1px solid #ffffff1c;border-radius:50%;top:-115px;left:-95px;pointer-events:none}
+.showcase-label{display:flex;justify-content:space-between;gap:12px;font-size:11px;color:#d4e6dc;margin-bottom:18px}
+.sample{position:relative;background:#fff;color:var(--ink);border-radius:15px;padding:20px;box-shadow:0 15px 35px #00150f35}
+.sample-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:16px}
+.sample-heading strong{font-size:18px}.sample-heading span{font-size:10px;color:var(--muted)}
+.photo-slot{height:104px;border:1px dashed #afc3b7;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-direction:column;background:#f1f5ef;color:#5b7166;font-size:11px;gap:5px}
+.photo-symbol{display:block;width:29px;height:23px;border:2px solid #829c8a;border-radius:4px;position:relative;overflow:hidden}
+.photo-symbol:after{content:'';position:absolute;width:17px;height:17px;background:#a8bba5;transform:rotate(45deg);top:13px;left:5px}
+.sample-name{padding-block:14px;font-size:13px;font-weight:700}.sample-name small{display:block;font-weight:400;color:var(--muted)}
+.sample-fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sample-field{background:#f4f6f2;border-radius:7px;padding:9px;font-size:11px}
+.sample-field span{display:block;color:var(--muted);font-size:10px}.sample-field b{display:block;height:5px;width:45%;margin-top:10px;background:#d4ded4;border-radius:3px}
+.sample-foot{margin-top:14px;font-size:10px;border-top:1px solid var(--line);padding-top:10px;color:var(--muted)}
+.showcase-caption{position:relative;font-size:11px;color:#dbe9e0;margin-top:15px;line-height:1.9}
+section{padding-block:44px}
+.section-intro{max-width:720px;margin-bottom:26px}.section-intro p{color:var(--muted);margin-top:10px}
+.kicker{font-size:12px;font-weight:700;color:#466e5b;display:block;margin-bottom:8px}
+.problem{border-block:1px solid var(--line)}
+.grid{display:grid;gap:16px}
+.card{background:var(--white);border:1px solid var(--line);padding:23px;border-radius:var(--radius)}
+.card p{color:var(--muted);font-size:14px;margin-top:8px}
+.icon{width:39px;height:39px;background:#eef3e9;display:grid;place-items:center;border-radius:11px;font-size:19px;margin-bottom:16px}
+.solution-box{display:grid;gap:28px;background:#e9eee4;padding:26px;border-radius:var(--radius)}
+.solution-copy p{color:#4a6054;margin-top:12px}
+.steps{list-style:none;counter-reset:steps;padding:0;margin:0;display:grid;gap:18px}
+.steps li{counter-increment:steps;position:relative;padding-inline-start:47px;font-size:14px;color:var(--muted)}
+.steps li:before{content:counter(steps,decimal-leading-zero);position:absolute;inset-inline-start:0;top:3px;font-size:12px;font-weight:700;background:var(--green);color:white;width:32px;height:32px;border-radius:50%;display:grid;place-items:center}
+.steps strong{display:block;color:var(--ink);font-size:16px}
+.note{margin-top:20px;border-inline-start:3px solid #b78639;padding:10px 16px;background:#fff9eb;font-size:13px;color:#66522f;border-radius:4px}
+.feature{border-top:1px solid var(--line);padding-block:20px}.feature p{font-size:14px;color:var(--muted);margin-top:7px}
+.audience{font-size:13px;color:var(--muted);padding-top:20px;border-top:1px solid var(--line);margin-top:15px}
+.packages{scroll-margin-top:20px}
+.tier-grid{display:grid;gap:18px}
+.tier{display:flex;flex-direction:column;background:white;border:1px solid var(--line);border-radius:var(--radius);padding:25px;position:relative}
+.tier.featured{border:2px solid var(--green);background:#f1f6f0}
+.tier-type{font-size:11px;color:#526953;margin-bottom:15px;font-weight:700}
+.tier h3{font-size:23px}
+.price{font-size:40px;line-height:1.4;font-weight:800;margin-top:16px;direction:ltr;text-align:right;letter-spacing:-1px}
+.qar{display:block;font-size:12px;color:var(--muted)}
+.tier-description{font-size:13px;color:var(--muted);margin-block:16px;border-bottom:1px solid var(--line);padding-bottom:16px}
+.tier ul{list-style:none;padding:0;margin:0 0 20px;font-size:13px}
+.tier li{position:relative;padding-inline-start:22px;margin-bottom:10px}
+.tier li:before{content:'✓';position:absolute;inset-inline-start:0;color:#356749;font-weight:700}
+.tier-end{margin-top:auto;font-size:12px;font-weight:700;color:var(--green);padding-top:12px;border-top:1px solid var(--line)}
+.payment-prompt{margin-top:24px;text-align:center;background:var(--green);color:white;border-radius:14px;padding:20px;font-weight:700}
+.payment-prompt small{display:block;font-weight:400;font-size:12px;color:#d7e5dd;margin-top:4px}
+.faq-list{border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 0;display:flex;align-items:baseline;justify-content:space-between;gap:18px;font-weight:700;font-size:15px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';flex-shrink:0;font-size:22px;line-height:1;color:#587060}
+details[open] summary:after{content:'−'}
+details p{color:var(--muted);font-size:14px;padding-bottom:21px;max-width:900px}
+.contact{display:grid;gap:16px;align-items:center;border:1px solid var(--line);background:#fff;border-radius:var(--radius);padding:26px;margin-bottom:36px}
+.contact h2{font-size:24px}.contact p{font-size:14px;color:var(--muted);margin-top:5px}
+.email{direction:ltr;unicode-bidi:isolate;display:inline-block;overflow-wrap:anywhere;font-weight:700;font-size:14px;color:#276b54}
+.footer{border-top:1px solid var(--line);padding-block:24px 30px;font-size:13px;color:var(--muted)}
+.footer p{margin-top:8px}.next-step{color:var(--ink);font-weight:700}
+@media(min-width:700px){.hero{grid-template-columns:1.2fr 1fr;gap:38px;padding-block:65px}.cta{width:auto}.grid.three{grid-template-columns:repeat(3,1fr)}.grid.two{grid-template-columns:repeat(2,1fr);gap:0 32px}.solution-box{grid-template-columns:1fr 1fr;padding:36px;gap:38px}.contact{grid-template-columns:1fr auto}.showcase{padding:28px}section{padding-block:54px}}
+@media(min-width:960px){.tier-grid{grid-template-columns:repeat(3,1fr)}.hero{gap:65px}.showcase{max-width:420px;width:100%;justify-self:end}.tier{padding:27px}.featured{transform:translateY(-7px)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="container">
+<header class="header">
+<div class="brand"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>واجهة</div>
+<div class="header-note">قوالب كتالوج الجملة<br>بالعربية والإنجليزية</div>
+</header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+<div>
+<span class="eyebrow">منتج رقمي جاهز للتعبئة · متاح للشراء الآن</span>
+<h1 id="hero-title">بيانات 12 منتجًا.<br>بلغتين.<br><em>في كتالوج جملة أوضح.</em></h1>
+<p class="lead">رتّب أسعارك، وتفاصيل التعبئة، والحد الأدنى للطلب في قالب عربي/إنجليزي؛ بدل تشتيتها بين المحادثات والملفات.</p>
+<div class="hero-details"><span class="tag">حقول واضحة للجملة</span><span class="tag">قوالب نصية قابلة للنسخ</span><span class="tag">استخدام ذاتي دون اشتراك</span></div>
+<button class="cta" type="button" onclick="document.getElementById('packages').scrollIntoView({block:'start'});document.getElementById('packages-title').focus({preventScroll:true})">قارن الباقات واختر ما يناسبك</button>
+<small class="hint">اختر باقتك ثم ادفع عبر الأزرار في الأسفل</small>
+</div>
+<div class="showcase" role="group" aria-label="تصوّر توضيحي لحقول بطاقة المنتج، وليس معاينة للملف النهائي">
+<div class="showcase-label"><span>من معلومات متفرقة إلى بطاقة واضحة</span><span lang="en" dir="ltr">AR / EN</span></div>
+<div class="sample">
+<div class="sample-heading"><strong>بطاقة المنتج</strong><span lang="en" dir="ltr">PRODUCT CARD</span></div>
+<div class="photo-slot"><i class="photo-symbol" aria-hidden="true"></i><span>موضع لصورة تضيفها أنت</span></div>
+<div class="sample-name">[اسم المنتج بالعربية]<small lang="en" dir="ltr">[Product name in English]</small></div>
+<div class="sample-fields">
+<div class="sample-field">رمز المنتج<span lang="en" dir="ltr">SKU</span><b aria-hidden="true"></b></div>
+<div class="sample-field">السعر والعملة<span lang="en" dir="ltr">Price / Currency</span><b aria-hidden="true"></b></div>
+<div class="sample-field">وحدة التسعير<span lang="en" dir="ltr">Pricing unit</span><b aria-hidden="true"></b></div>
+<div class="sample-field">عدد القطع في العبوة<span lang="en" dir="ltr">Units per pack</span><b aria-hidden="true"></b></div>
+<div class="sample-field">الحد الأدنى للطلب<span lang="en" dir="ltr">Minimum order</span><b aria-hidden="true"></b></div>
+<div class="sample-field">وحدة الحد الأدنى<span lang="en" dir="ltr">Order unit</span><b aria-hidden="true"></b></div>
+</div>
+<div class="sample-foot">تاريخ الإصدار · صلاحية الأسعار · بيانات التواصل</div>
+</div>
+<p class="showcase-caption">هذا رسم توضيحي للحقول فقط. المنتج ملفات نصية، ولا يتضمن هذا التصميم البصري أو صورًا مدمجة أو كتالوجًا مصممًا باسم منشأتك.</p>
+</div>
+</section>
+<section class="problem" aria-labelledby="problem-title">
+<div class="section-intro"><span class="kicker">المشكلة ليست في صور منتجاتك</span><h2 id="problem-title">المشتري يحتاج تفاصيل العرض في مكان واحد.</h2><p>صورة في محادثة، وسعر في ملف، وتفاصيل التعبئة في رسالة أخرى. هكذا يصعب الرجوع إلى عرض الجملة كاملًا.</p></div>
+<div class="grid three">
+<article class="card"><span class="icon" aria-hidden="true">↔</span><h3>السعر لأي وحدة؟</h3><p>ذكر السعر وحده لا يوضح إن كان للقطعة أم للعبوة، ولا ما إذا كان يشمل الشحن والضرائب.</p></article>
+<article class="card"><span class="icon" aria-hidden="true">▦</span><h3>ما الحد الأدنى للطلب؟</h3><p>عدد العبوات وعدد القطع ليسا الشيء نفسه. تحتاج كل معلومة إلى حقل مستقل ووحدة واضحة.</p></article>
+<article class="card"><span class="icon" aria-hidden="true">文</span><h3>أين النسخة الإنجليزية؟</h3><p>المعلومات المتفرقة تصعّب مقابلة البيانات بالعربية والإنجليزية عند مخاطبة مشترين مختلفين.</p></article>
+</div>
+</section>
+<section aria-labelledby="solution-title">
+<div class="solution-box">
+<div class="solution-copy"><span class="kicker">الحل: هيكل جاهز بدل صفحة فارغة</span><h2 id="solution-title">أنت تعرف منتجاتك.<br>«واجهة» ترتّب مواضع معلوماتها.</h2><p>هيكل مقترح من 6 صفحات: غلاف، و4 صفحات لعرض 12 منتجًا، وصفحة للبيانات التجارية. حقول عربية وإنجليزية تساعدك على عرض التفاصيل بطريقة متسقة.</p></div>
+<ol class="steps"><li><strong>اجمع البيانات</strong>جهّز أسماء المنتجات وصورها وأسعارها ووحدات التعبئة والطلب.</li><li><strong>انسخ القالب واملأه</strong>استخدم محرر مستندات يدعم العربية، وأضف محتوى منتجاتك باللغتين.</li><li><strong>راجع، ثم شارك</strong>نسّق المستند، وتحقق من البيانات، ثم صدّره إلى PDF للطباعة أو الإرسال.</li></ol>
+</div>
+<p class="note">مهم قبل الشراء: هذه قوالب نصية ذاتية الاستخدام، وليست خدمة تصميم أو ترجمة مخصصة. إدخال البيانات والصور، ومراجعتها وتنسيقها مسؤوليتك. عدد الصفحات النهائي يتغير بحسب تنسيقك.</p>
+</section>
+<section aria-labelledby="features-title">
+<div class="section-intro"><span class="kicker">مزايا المنتج</span><h2 id="features-title">تفاصيل عملية تخدم عرض الجملة.</h2></div>
+<div class="grid two">
+<article class="feature"><h3>لغتان في هيكل واحد</h3><p>عناوين الحقول والتعليمات الأساسية بالعربية والإنجليزية، مع مواضع لإضافة أسماء منتجاتك ومحتواها باللغتين.</p></article>
+<article class="feature"><h3>تمييز السعر عن التعبئة</h3><p>حقول منفصلة للسعر والعملة ووحدة التسعير وعدد القطع في العبوة، والحد الأدنى للطلب ووحدته.</p></article>
+<article class="feature"><h3>سياق تجاري أوضح</h3><p>حقول لتاريخ الإصدار وصلاحية الأسعار وبيان شمول الشحن والضرائب أو عدم شمولهما وبيانات التواصل.</p></article>
+<article class="feature"><h3>بسيط وقابل لإعادة الاستخدام</h3><p>ملفات TXT بترميز UTF-8، قابلة للنسخ والتعديل دون برمجة أو أداة تصميم محددة، للاستخدام داخل منشأة واحدة.</p></article>
+</div>
+<p class="audience">مناسب لمورّدي الهدايا والقرطاسية والديكور غير المقلّد في الأردن ولبنان وفلسطين والعراق والسعودية والإمارات، وللمورّدين العرب الذين يخاطبون مشترين عالميين.</p>
+</section>
+<section class="packages" id="packages" aria-labelledby="packages-title">
+<div class="section-intro"><span class="kicker">الباقات</span><h2 id="packages-title" tabindex="-1">اختر مستوى التنظيم الذي تحتاجه.</h2><p>ابدأ بالقالب، أو أضف أدوات جمع البيانات والمراجعة، أو وسّع باقتك برسائل التواصل وسجل التحديثات.</p></div>
+<div class="tier-grid">
+<article class="tier">
+<div class="tier-type">للبدء بكتالوجك</div><h3>بداية واضحة</h3>
+<div class="price">$9</div><small class="qar">نحو ≈ ٣٣ ر.ق تقريباً — تقدير بالريال القطري</small>
+<p class="tier-description">لمن جهّز بياناته ويحتاج إلى هيكل واضح لتعبئتها.</p>
+<ul><li>قالب نصي عربي/إنجليزي لـ12 منتجًا.</li><li>هيكل مقترح من 6 صفحات ومواضع للصور.</li><li>حقول الأسعار والتعبئة والحد الأدنى للطلب والبيانات التجارية.</li><li>تعليمات تعبئة مختصرة.</li><li>ترخيص استخدام داخل منشأة واحدة.</li></ul>
+<p class="tier-end">الأساس لتنظيم معلومات منتجاتك.</p>
+</article>
+<article class="tier featured">
+<div class="tier-type">لجمع البيانات ومراجعتها</div><h3>عرض منظم</h3>
+<div class="price">$19</div><small class="qar">نحو ≈ ٦٩ ر.ق تقريباً — تقدير بالريال القطري</small>
+<p class="tier-description">لمن يحتاج إلى ترتيب المعلومات قبل تعبئة الكتالوج ومراجعتها قبل المشاركة.</p>
+<ul><li>القالب الأساسي وتعليمات التعبئة وحقوله التجارية.</li><li>نموذج مستقل لجمع بيانات 12 منتجًا.</li><li>قائمة تحقق من 20 نقطة لمراجعة البيانات واتساق اللغتين.</li><li>مثال تعليمي مكتمل لمنتج افتراضي واحد باللغتين.</li><li>ترخيص استخدام داخل منشأة واحدة.</li></ul>
+<p class="tier-end">من جمع البيانات إلى التحقق من اكتمالها.</p>
+</article>
+<article class="tier">
+<div class="tier-type">لتنظيم التواصل والتعديلات</div><h3>تواصل جاهز</h3>
+<div class="price">$29</div><small class="qar">نحو ≈ ١٠٦ ر.ق تقريباً — تقدير بالريال القطري</small>
+<p class="tier-description">لمن يريد قوالب مراسلات قابلة للتخصيص إلى جانب أدوات إعداد الكتالوج.</p>
+<ul><li>القالب الأساسي ونموذج جمع البيانات وقائمة التحقق والمثال التعليمي.</li><li>6 رسائل قابلة للتخصيص، كل منها بالعربية والإنجليزية.</li><li>رسائل للإرسال والسعر والتعبئة والحد الأدنى والمتابعة وتحديث الأسعار.</li><li>سجل تعديلات تعبئه بنفسك، دون خدمة تحديث لاحقة.</li><li>ترخيص استخدام داخل منشأة واحدة.</li></ul>
+<p class="tier-end">أدوات للكتالوج والمراسلات المرتبطة به.</p>
+</article>
+</div>
+<div class="payment-prompt">اختر باقتك ثم ادفع عبر الأزرار في الأسفل<small>الأسعار بالدولار الأمريكي. المعادل بالريال القطري للتقريب فقط. لا يوجد اشتراك ضمن الباقات.</small></div>
+</section>
+<section aria-labelledby="faq-title">
+<div class="section-intro"><span class="kicker">الأسئلة الشائعة</span><h2 id="faq-title">لتعرف بالضبط ما يناسب عملك.</h2></div>
+<div class="faq-list">
+<details><summary>هل هذا كتالوج مصمم وجاهز باسم شركتي؟</summary><p>لا. المنتج قوالب نصية جاهزة للتعبئة، وليس خدمة إعداد كتالوج مخصص. تضيف بيانات منتجاتك وصورها، وتراجعها وتنسق المستند بنفسك قبل تصديره إلى PDF. تصميم هذه الصفحة والرسم التوضيحي فيها ليسا جزءًا من الملفات.</p></details>
+<details><summary>ما صيغة الملفات؟ وهل أحتاج إلى برمجة أو اشتراك تصميم؟</summary><p>الملفات بصيغة TXT بترميز UTF-8، وتستخدمها بالنسخ إلى محرر مستندات يدعم العربية. لا تحتاج إلى برمجة أو أداة تصميم محددة. الملفات النصية لا تحتوي على صور مدمجة أو تصميم بصري نهائي، وقد يتغير عدد الصفحات بحسب الخطوط والصور والتنسيق.</p></details>
+<details><summary>ماذا يعني أن القالب بلغتين؟ وهل تُترجم منتجاتي؟</summary><p>عناوين الحقول والتعليمات الأساسية والقوالب المرفقة مكتوبة بالعربية والإنجليزية. أما أسماء منتجاتك وأوصافها فتضيفها أنت باللغتين؛ ترجمة محتواك أو مراجعته مراجعة بشرية ليست مشمولة. راجع المواصفات والادعاءات قبل نشرها.</p></details>
+<details><summary>كيف يوضّح الفرق بين سعر القطعة وسعر العبوة؟</summary><p>يوفر حقولًا منفصلة للسعر والعملة ووحدة التسعير وعدد القطع في العبوة والحد الأدنى للطلب ووحدته. يمكنك توضيح أن السعر للقطعة، بينما الحد الأدنى للطلب عبوة تحتوي على عدد محدد من القطع. القالب لا يحسب الأسعار تلقائيًا ولا يتحقق من صحتها.</p></details>
+<details><summary>هل يصلح للطباعة ولإرسال عروض الجملة خارج بلدي؟</summary><p>يمكنك تصديره بعد التعبئة والتنسيق إلى PDF للمشاركة والطباعة المكتبية. راجع اتجاه العربية ووضوح الصور قبل الإرسال. تجهيز المطابع المتخصص غير مشمول، ووجود محتوى بالإنجليزية لا يثبت مطابقة منتجاتك لمتطلبات الاستيراد أو البيع في أي دولة.</p></details>
+<details><summary>هل يتطلب المنتج موعد تنفيذ أو اشتراكًا؟</summary><p>لا. الملفات جاهزة للاستخدام الذاتي فور استلامها، دون موعد إعداد مخصص أو اشتراك أو خدمات مؤجلة ضمن الباقات. سجل التحديثات في الباقة الثالثة أداة تعبئها بنفسك، وليس خدمة لتحديث كتالوجك نيابة عنك. قد يطبق مزود الدفع أو البنك رسوم تحويل عملة منفصلة؛ راجع الإجمالي قبل تأكيد الدفع.</p></details>
+<details><summary>هل يمكنني استخدام القوالب تجاريًا؟ وهل تضمن زيادة المبيعات؟</summary><p>نعم، داخل منشأة واحدة لإعداد كتالوجات منتجاتها ومشاركتها مع المشترين، بشرط امتلاك حقوق الصور والمحتوى وعدم عرض منتجات مقلّدة. لا يجوز إعادة بيع القوالب أو توزيعها فارغة. لا نضمن مبيعات أو أرباحًا؛ فائدتها تنظيم المعلومات وتقليل الالتباس، وتعتمد النتيجة على بياناتك وعرضك ومنتجاتك.</p></details>
+</div>
+</section>
+<section class="contact" aria-labelledby="contact-title">
+<div><h2 id="contact-title">للتواصل</h2><p>لديك سؤال عن ملاءمة القوالب لمنتجاتك؟ راسلنا قبل اختيار الباقة.</p></div>
+<a class="email" href="mailto:qff.investment@gmail.com">qff.investment@gmail.com</a>
+</section>
+</main>
+<footer class="footer">
+<strong>واجهة — قوالب كتالوج الجملة بلغتين</strong>
+<p>معلومات مرتبة. تفاصيل أوضح. دون وعود بمبيعات مضمونة.</p>
+<p class="next-step">⚡ خطوتك الرابحة التالية: اختر اليوم الباقة المناسبة لتنظيم بيانات أول 12 منتجًا، ثم ادفع عبر الأزرار في الأسفل.</p>
+</footer>
+</div>
+<!-- mared:legal:start --><section dir="rtl" lang="ar" style="max-width:760px;margin:32px auto;padding:20px 16px;border-top:1px solid rgba(0,0,0,.12);font-family:system-ui,sans-serif;line-height:1.8">
+<h2 style="font-size:20px">ما ستحصل عليه</h2><p>واجهة — قوالب كتالوج الجملة بلغتين — صور منتجاتك جاهزة، لكن معلومات الجملة متفرقة؟ «واجهة» حزمة قوالب نصية عربية/إنجليزية تساعدك على جمعها في كتالوج واضح تشاركه مع المتاجر والموزعين.
+
+مناسبة لمورّدي الهدايا والقرطاسية والديكور غير المقلّد في الأردن ولبنان وفلسطين والعراق والسعودية والإمارات، وللمورّدين العرب الذين يخاطبون مشترين عالميين.
+
+يتضمن القالب الأساسي هيكلًا مقترحًا من 6 صفحات: غلاف، و4 صفحات لعرض 12 منتجًا، وصفحة للبيانات التجارية. لكل منتج موضع للصورة وحقول للاسم بالعربية والإنجليزية، ورمز SKU، والسعر، والعملة، ووحدة التسعير، وعدد القطع في العبوة، والحد الأدنى للطلب. يتضمن أيضًا تاريخ الإصدار وحقول بيانات التواصل.
+
+هذا منتج رقمي ذاتي الاستخدام، وليس خدمة تصميم أو ترجمة مخصصة.</p>
+<h3>الأسعار النهائية والباقات</h3><ul><li style="margin:8px 0"><b>بداية واضحة</b>: <b>$9</b> <small style="opacity:.75">(≈ ٣٣ ر.ق تقريباً)</small> — <a href="https://paypal.me/MMS71017/9USD" target="_blank" rel="noopener" data-mared-buy="9" style="font-weight:700">اشترِ هذه الباقة</a><br><span style="font-size:13px">تشمل: ملف TXT بترميز UTF-8 يحتوي على قالب عربي/إنجليزي لـ12 منتجًا، بهيكل مقترح من 6 صفحات: غلاف، و4 صفحات منتجات، وصفحة بيانات تجارية.، حقول لتاريخ الإصدار، ومدة صلاحية الأسعار التي يحددها البائع، وبيان شمول الشحن والضرائب أو عدم شمولهما، ووسائل التواصل.، تعليمات تعبئة مختصرة، مع حد مقترح للوصف يبلغ 40 كلمة لكل منتج عبر اللغتين.، ترخيص استخدام داخل منشأة واحدة لمنتجاتها، مع السماح بمشاركة الكتالوج الناتج مع مشتريها؛ لا يسمح بإعادة بيع القالب أو توزيعه فارغًا.</span></li><li style="margin:8px 0"><b>عرض منظم</b>: <b>$19</b> <small style="opacity:.75">(≈ ٦٩ ر.ق تقريباً)</small> — <a href="https://paypal.me/MMS71017/19USD" target="_blank" rel="noopener" data-mared-buy="19" style="font-weight:700">اشترِ هذه الباقة</a><br><span style="font-size:13px">تشمل: ملف TXT بترميز UTF-8 يحتوي على قالب عربي/إنجليزي لـ12 منتجًا: غلاف، و4 صفحات منتجات، وصفحة بيانات تجارية، مع مواضع للصور وتعليمات التعبئة.، ملف TXT مستقل لنموذج جمع بيانات 12 منتجًا قبل إدخالها في الكتالوج.، ملف TXT مستقل لقائمة تحقق من 20 نقطة لمراجعة اكتمال البيانات، واتساق اللغتين، والتمييز بين سعر القطعة وسعر العبوة.، مثال تعليمي مكتمل لمنتج افتراضي واحد بالعربية والإنجليزية، بأسعار توضيحية لا تمثل عرضًا من مورّد حقيقي.، ترخيص استخدام داخل منشأة واحدة لمنتجاتها، مع السماح بمشاركة الكتالوج الناتج مع مشتريها؛ لا يسمح بإعادة بيع القوالب أو توزيعها فارغة.</span></li><li style="margin:8px 0"><b>تواصل جاهز</b>: <b>$29</b> <small style="opacity:.75">(≈ ١٠٦ ر.ق تقريباً)</small> — <a href="https://paypal.me/MMS71017/29USD" target="_blank" rel="noopener" data-mared-buy="29" style="font-weight:700">اشترِ هذه الباقة</a><br><span style="font-size:13px">تشمل: ملف TXT بترميز UTF-8 يحتوي على قالب عربي/إنجليزي لـ12 منتجًا: غلاف، و4 صفحات منتجات، وصفحة بيانات تجارية، مع مواضع للصور وتعليمات التعبئة.، ملف TXT لنموذج جمع بيانات 12 منتجًا، وملف TXT لقائمة تحقق من 20 نقطة، ومثال تعليمي مكتمل لمنتج افتراضي واحد باللغتين.، ملف TXT لسجل تحديثات الكتالوج يتضمن تاريخ التعديل ورمز المنتج والبيان السابق والبيان الجديد وحالة المراجعة؛ لا يشمل تحديثات ينفذها البائع لاحقًا.، ترخيص استخدام داخل منشأة واحدة لمنتجاتها، مع السماح بمشاركة الكتالوج الناتج مع مشتريها؛ لا يسمح بإعادة بيع القوالب أو توزيعها فارغة.</span></li></ul><p style="font-size:13px">السعر النهائي بالدولار الأمريكي ويُدفع عبر PayPal بلا رسوم إضافية من البائع. المبلغ بالريال تقريبي للإيضاح فقط، وقد يطبّق PayPal أو بنكك رسوم تحويل عملة.</p>
+<h3>طريقة التسليم</h3><p>بعد تأكيد الدفع عبر PayPal يصلك المنتج (ملف رقمي) على بريدك المسجّل في PayPal خلال ٢٤ ساعة كحد أقصى.</p><p dir="ltr" lang="en" style="font-size:13px">Digital file delivered to your PayPal email within 24 hours of payment confirmation.</p>
+<h3>سياسة الاسترداد</h3><p>يمكن طلب إلغاء الشراء واسترداد المبلغ كاملًا قبل تسليم الملفات. بعد التسليم، إذا كانت الملفات تالفة أو ناقصة أو تختلف جوهريًا عن الوصف، تواصل مع البائع خلال 14 يومًا من الشراء مع رقم الطلب ووصف المشكلة؛ يُقدّم ملف بديل مطابق، أو يُرد المبلغ كاملًا إذا تعذر توفيره خلال 3 أيام عمل من استلام البلاغ. يُرد أي تحصيل مكرر بالخطأ بعد التحقق. لا يشمل الاسترداد لمجرد تغيير الرأي بعد استلام ملفات مطابقة للوصف، إلا إذا منحك القانون المطبق حقًا أوسع. تُعاد المبالغ إلى وسيلة الدفع الأصلية، وتخضع مدة ظهورها لمزود الدفع. هذه السياسة لا تنتقص من حقوق المستهلك الإلزامية. مهلة الأيام السبعة لا تُسقط حقوقك القانونية عند وجود عيب أو عدم مطابقة، ولا نفرض الاستبدال بدل الاسترداد متى كان الاسترداد حقًا لك، وإذا منحك قانون بلدك حقوقًا أوسع (مثل حق العدول) فهي محفوظة.</p>
+<h3>البائع والتواصل</h3><p>البائع: سمارت وورك — سجل تجاري قطري رقم 257327 — العنوان: قطر — للتواصل: <a href="mailto:qff.investment@gmail.com">qff.investment@gmail.com</a></p>
+<p><a href="terms.html">شروط البيع</a> · <a href="privacy.html">سياسة الخصوصية</a></p>
+</section><!-- mared:legal:end --><!-- mared:track:start --><script>(function(){var E="https://project--f828acae-b1b1-4da9-85f0-b801f1be3701-dev.lovable.app/api/public/track",P="d8156dd5-17d8-46cb-9730-ea584ac7de6e";function s(k,t){try{var d=JSON.stringify({p:P,k:k,t:t||""});if(navigator.sendBeacon){navigator.sendBeacon(E,new Blob([d],{type:"text/plain"}));}else{fetch(E,{method:"POST",body:d,mode:"no-cors",keepalive:true});}}catch(e){}}s("view");document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a");if(!a)return;var h=a.getAttribute("href")||"";if(/paypal\./i.test(h)){var m=h.match(/\/(\d+(?:\.\d+)?)USD/i);s("paypal_click",m?m[1]:"other");}},true);})();</script><!-- mared:track:end --><!-- mared:payouts:start --><section dir="rtl" style="text-align:center;padding:32px 16px;margin-top:32px;border-top:1px solid rgba(0,0,0,.08)"><p style="margin:0 0 12px;font-family:system-ui,sans-serif;font-weight:700">ادعم / اشترِ الآن</p><a href="https://paypal.me/MMS71017" target="_blank" rel="noopener" data-mared-payout="paypal" style="display:inline-block;margin:6px;padding:12px 22px;border-radius:12px;background:#e8b44a;color:#1a1408;font-weight:700;text-decoration:none;font-family:system-ui,sans-serif">ادفع عبر PayPal</a></section><!-- mared:payouts:end --></body>
+</html>
